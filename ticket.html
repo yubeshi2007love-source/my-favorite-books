@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>本を購入する - 本の紹介</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+       
+        body {
+            font-family: 'Segoe UI', 'Hiragino Sans', 'Meiryo', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+       
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+       
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+        }
+       
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* ナビゲーション */
+        .nav-bar {
+            background: #2c3e50;
+            padding: 1rem 0;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+       
+        .nav-bar ul {
+            display: flex;
+            justify-content: center;
+            gap: 4rem;
+            list-style: none;
+        }
+       
+        .nav-bar a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.15rem;
+            font-weight: 600;
+            padding: 0.8rem 1.8rem;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+       
+        .nav-bar a:hover {
+            background: rgba(255,255,255,0.2);
+            color: #ffd700;
+        }
+       
+        .nav-bar a.active {
+            background: #e74c3c;
+            color: white;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 20px;
+        }
+       
+        .purchase-card {
+            background: white;
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+            text-align: center;
+        }
+       
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+       
+        .purchase-list {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: left;
+        }
+       
+        .purchase-list li {
+            margin: 1.2rem 0;
+            font-size: 1.15rem;
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+        }
+       
+        .purchase-list a {
+            color: #e74c3c;
+            text-decoration: none;
+            font-weight: 600;
+        }
+       
+        .purchase-list a:hover {
+            text-decoration: underline;
+        }
+       
+        footer {
+            text-align: center;
+            padding: 3rem 1rem 2rem;
+            color: #7f8c8d;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📚 本の紹介</h1>
+        <p class="subtitle">おすすめ作品集</p>
+    </header>
+
+    <!-- ナビゲーション -->
+    <div class="nav-bar">
+        <ul>
+            <li><a href="index.html">あらすじ紹介</a></li>
+            <li><a href="#" class="active">購入リンク</a></li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <div class="purchase-card">
+            <h2>本を購入する</h2>
+            <p style="margin-bottom: 2rem; font-size: 1.1rem; color: #555;">
+                これらの本は以下の場所で購入できます。
+            </p>
+           
+            <ul class="purchase-list">
+                <li><a href="https://www.amazon.co.jp/" target="_blank">Amazon（紙書籍・Kindle）</a></li>
+                <li><a href="https://bookwalker.jp/" target="_blank">BookWalker（電子書籍専門）</a></li>
+                <li><a href="https://www.amazon.co.jp/gp/kindle/pc/download" target="_blank">Kindleアプリをダウンロード</a></li>
+                <li>楽天ブックス</li>
+                <li>紀伊國屋書店・丸善などの大型書店</li>
+                <li><a href="https://www.honzuki.jp/" target="_blank">honzuki（本の情報サイト）</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 本の森 - All Rights Reserved</p>
+    </footer>
+</body>
+</html>
